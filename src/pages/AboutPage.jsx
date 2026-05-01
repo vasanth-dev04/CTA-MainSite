@@ -213,11 +213,11 @@ function WhoWeServe() {
   // const ref = useScrollReveal()
 
   const categories = [
-    { icon: <img src='/src/assets/launch.png' style={{width:'40px'}}/> , title: 'Startups', desc: 'Early-stage brands that need to build presence, voice, and credibility fast — from scratch.' },
-    { icon: <img src='/src/assets/direct-marketing.png' style={{width:'40px'}}/>, title: 'D2C Brands', desc: 'Direct-to-consumer businesses that need content, campaigns, and a digital identity that converts.' },
-    { icon: <img src='/src/assets/medical-heart.png' style={{width:'40px'}}/>, title: 'Hospitals & Healthcare', desc: 'Trust-first industries that need a consistent, credible, and human online presence.' },
-    { icon: <img src='/src/assets/food.png' style={{width:'40px'}}/>, title: 'Restaurants & F&B', desc: 'Brands where visuals do the heavy lifting — we make the food look as good as it tastes.' },
-    { icon: <img src='/src/assets/five-stars.png' style={{width:'40px'}}/>, title: 'Hotels & Hospitality', desc: 'Brands that sell experience — we translate that into content and campaigns that fill rooms.' },
+    { icon: <img src='/launch.png' style={{width:'40px'}}/> , title: 'Startups', desc: 'Early-stage brands that need to build presence, voice, and credibility fast — from scratch.' },
+    { icon: <img src='/direct-marketing.png' style={{width:'40px'}}/>, title: 'D2C Brands', desc: 'Direct-to-consumer businesses that need content, campaigns, and a digital identity that converts.' },
+    { icon: <img src='/medical-heart.png' style={{width:'40px'}}/>, title: 'Hospitals & Healthcare', desc: 'Trust-first industries that need a consistent, credible, and human online presence.' },
+    { icon: <img src='/food.png' style={{width:'40px'}}/>, title: 'Restaurants & F&B', desc: 'Brands where visuals do the heavy lifting — we make the food look as good as it tastes.' },
+    { icon: <img src='/five-stars.png' style={{width:'40px'}}/>, title: 'Hotels & Hospitality', desc: 'Brands that sell experience — we translate that into content and campaigns that fill rooms.' },
   ]
 
   return (
