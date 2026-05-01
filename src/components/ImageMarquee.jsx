@@ -1,5 +1,6 @@
 
 const row1 = [
+
   { src: '/BIRUNGA2.jpg', alt: 'Client 1' },
   { src: '/ELITE.jpg', alt: 'Client 2' },
   { src: '/JC-removebg-preview.png', alt: 'Client 3' },
@@ -11,6 +12,19 @@ const row1 = [
   { src: '/SIVA.jpg', alt: 'Client 7' },
   { src: '/DG.jpg', alt: 'Client 7' },
   { src: '/SAILORBAR.jpg', alt: 'Client 7' },  
+
+  { src: '/assets/BIRUNGA2.jpg', alt: 'Client 1' },
+  { src: '/assets/ELITE.jpg', alt: 'Client 2' },
+  { src: '/src/assets/JC-removebg-preview.png', alt: 'Client 3' },
+  { src: '/src/assets/KEF.jpg', alt: 'Client 4' },
+  { src: '/src/assets/MM-removebg-preview.png', alt: 'Client 5' },
+  { src: '/src/assets/MOD.jpg', alt: 'Client 6' },
+  { src: '/src/assets/NAKSHATHRA-removebg-preview.png', alt: 'Client 7' },
+  { src: '/src/assets/SHRIKARA.jpg', alt: 'Client 7' },
+  { src: '/src/assets/SIVA.jpg', alt: 'Client 7' },
+  { src: '/src/assets/DG.jpg', alt: 'Client 7' },
+  { src: '/src/assets/SAILORBAR.jpg', alt: 'Client 7' },  
+
 ]
 
 const row2 = [

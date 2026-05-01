@@ -65,7 +65,7 @@ export default function Navbar() {
             src="/ctf-logo.png"
             alt=""
             style={{
-              filter: logoColor === "#ffffff" ? "invert(1)" : "invert(0%)",
+              filter: logoColor === "#ffffff" ? "invert(1) grayscale(1)": "invert(0%)",
             }}
           />
         </Link>
