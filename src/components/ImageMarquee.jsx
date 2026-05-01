@@ -1,7 +1,7 @@
 
 const row1 = [
-  { src: '/src/assets/BIRUNGA2.jpg', alt: 'Client 1' },
-  { src: '/src/assets/ELITE.jpg', alt: 'Client 2' },
+  { src: '/assets/BIRUNGA2.jpg', alt: 'Client 1' },
+  { src: '/assets/ELITE.jpg', alt: 'Client 2' },
   { src: '/src/assets/JC-removebg-preview.png', alt: 'Client 3' },
   { src: '/src/assets/KEF.jpg', alt: 'Client 4' },
   { src: '/src/assets/MM-removebg-preview.png', alt: 'Client 5' },
